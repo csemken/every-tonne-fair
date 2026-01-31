@@ -60,4 +60,38 @@ statsmodels.graphics.gofplots.qqplot_2samples(irf_2100.data, proj_2100.data, xla
 # %%
 scipy.stats.linregress(irf_2100.data, proj_2100.data)
 
+# %% [markdown]
+# ## Decile matrix
+
+# %% [markdown]
+# Mode
+
 # %%
+df = pd.DataFrame({"irf": irf_2100, "warming": proj_2100})
+df["irf_decile"] = pd.qcut(df["irf"], 10, labels=False) + 1
+df["warming_decile"] = pd.qcut(df["warming"], 10, labels=False) + 1
+irf_to_warming_decile_map = (
+    df.groupby("irf_decile")["warming_decile"]
+    .agg(lambda s: s.value_counts().idxmax())
+    .astype(int)
+    .to_dict()
+)
+irf_to_warming_decile_map
+
+
+# %% [markdown]
+# Median
+
+# %%
+df = pd.DataFrame({"irf": irf_2100, "warming": proj_2100})
+df["irf_decile"] = pd.qcut(df["irf"], 10, labels=False) + 1
+df["warming_decile"] = pd.qcut(df["warming"], 10, labels=False) + 1
+irf_to_warming_decile_map = (
+    df.groupby("irf_decile")["warming_decile"]
+    .median()
+    .round()
+    .astype(int)
+    .to_dict()
+)
+irf_to_warming_decile_map
+
