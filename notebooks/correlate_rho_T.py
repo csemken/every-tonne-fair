@@ -7,7 +7,7 @@
 #       format_version: '1.3'
 #       jupytext_version: 1.19.1
 #   kernelspec:
-#     display_name: Python 3 (ipykernel)
+#     display_name: .conda
 #     language: python
 #     name: python3
 # ---
@@ -21,7 +21,7 @@ import statsmodels.graphics.gofplots
 import xarray as xr
 
 # %%
-irf = xr.load_dataset('../output/irf_1GtCO2.nc')
+irf = xr.load_dataset('../output/scenario_projections_fair.nc')
 
 # %%
 # pooling 8 SSPs
