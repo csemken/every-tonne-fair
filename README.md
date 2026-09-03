@@ -30,7 +30,6 @@ jupytext --sync notebooks/*
 Execute the notebooks in the following order:
 1. `alternative-scenarios.ipynb`
 2. `alternative-scenarios-pulse.ipynb`
-3. `correlate_rho_T.ipynb`
 
 Replication requires at least 16GB of RAM and takes approximately 10 minutes.
 
