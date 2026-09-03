@@ -32,8 +32,6 @@ Execute the notebooks in the following order:
 2. `alternative-scenarios-pulse.ipynb`
 3. `correlate_rho_T.ipynb`
 
-The legacy notebook that runs the SSPs is included but no longer part of the workflow.
-
 Replication requires at least 16GB of RAM and takes approximately 10 minutes.
 
 To re-export the notebooks, run:
