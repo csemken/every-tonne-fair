@@ -350,6 +350,6 @@ ds
 os.makedirs('../output/', exist_ok=True)
 
 # %%
-ds.to_netcdf('../output/irf_1GtCO2_new_scenarios.nc')
+ds.to_netcdf('../output/irf_1GtCO2.nc')
 
 # %%

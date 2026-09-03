@@ -7,7 +7,7 @@
 #       format_version: '1.3'
 #       jupytext_version: 1.19.1
 #   kernelspec:
-#     display_name: Python 3 (ipykernel)
+#     display_name: .conda
 #     language: python
 #     name: python3
 # ---
@@ -315,4 +315,4 @@ ds
 os.makedirs('../output/', exist_ok=True)
 
 # %%
-ds.to_netcdf('../output/irf_1GtCO2.nc')
+ds.to_netcdf('../output/irf_1GtCO2_historical.nc')

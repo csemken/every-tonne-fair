@@ -232,6 +232,6 @@ ds
 os.makedirs('../output/', exist_ok=True)
 
 # %%
-ds.to_netcdf('../output/scenario_projections_fair.nc')
+ds.to_netcdf('../output/scenario_projections.nc')
 
 # %%
